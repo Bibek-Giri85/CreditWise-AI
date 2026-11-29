@@ -32,6 +32,3 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn.
 - `Loan_Approval_Prediction.ipynb` – notebook containing the data analysis, preprocessing, model training, and evaluation.
 - `loan_approval_data.csv` – dataset used by the notebook.
 
-## How to Run
-
-Keep the notebook and `loan_approval_data.csv` in the same folder. Install the required Python libraries, then open the notebook in Jupyter Notebook or Google Colab and run the cells. The CSV filename must match the filename used in the notebook.
